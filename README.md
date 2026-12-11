@@ -25,7 +25,7 @@
 
 ---
 
-## 🪔 Kaun Hai Ye? *(Who's She)*
+## 🪔 Stuti Katiyar *(Who's She)*
 
 > **"Build robust pipelines. Validate before trusting."** 💅
 
